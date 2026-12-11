@@ -1243,6 +1243,100 @@ h1, h2, h3, h4 {
     margin-bottom: 16px;
 }
 
+.listing-deliverable {
+    scroll-margin-top: 96px;
+    margin: 0 clamp(12px, 4vw, 48px) clamp(20px, 4vw, 40px);
+    padding: clamp(16px, 3vw, 32px);
+    background: #f2f0eb;
+    border: 1px solid #d8ddd6;
+    border-radius: 20px;
+    color: #172e2a;
+}
+
+.listing-deliverable h3 {
+    color: inherit;
+    font-size: clamp(1.25rem, 2.6vw, 1.85rem);
+    line-height: 1.25;
+    margin-bottom: 6px;
+}
+
+.listing-deliverable-intro,
+.listing-deliverable-note {
+    color: #52625d;
+}
+
+.listing-deliverable-comparison {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 16px 0;
+}
+
+.listing-deliverable-card {
+    --sample-accent: #884b21;
+    --sample-highlight: #fff5e9;
+    padding: clamp(12px, 2vw, 20px);
+    background: #fff;
+    border: 1px solid #cfd8d3;
+    border-radius: 14px;
+}
+
+.listing-deliverable-card.after {
+    --sample-accent: #145d4f;
+    --sample-highlight: #e8f5ef;
+}
+
+.listing-deliverable-label {
+    color: var(--sample-accent);
+    font-size: 0.78rem;
+    font-weight: 800;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.listing-deliverable-app {
+    font-weight: 750;
+    margin-bottom: 8px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e3e9e5;
+}
+
+.listing-deliverable-field {
+    color: #52625d;
+    font-size: 0.75rem;
+    margin-bottom: 6px;
+}
+
+.listing-deliverable-copy {
+    padding: 10px 12px;
+    background: var(--sample-highlight);
+    border: 1px solid var(--sample-accent);
+    border-radius: 8px;
+    font-weight: 650;
+    line-height: 1.55;
+    overflow-wrap: anywhere;
+}
+
+.listing-deliverable-note {
+    margin-top: 8px;
+    font-size: 0.875rem;
+}
+
+.listing-deliverable-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #145d4f;
+    font-weight: 750;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+@media (max-width: 640px) {
+    .listing-deliverable { margin-inline: 8px; padding: 12px; scroll-margin-top: 140px; }
+    .listing-deliverable-comparison { grid-template-columns: minmax(0, 1fr); gap: 10px; }
+}
+
 .addons-header {
     text-align: center;
     margin-bottom: 36px;
@@ -2100,7 +2194,7 @@ h1, h2, h3, h4 {
                             </button>
 
                             <div class="hero-price-anchor">
-                                <span class="hero-price-tag" data-en="Starting at $199" data-jp="定額 $199〜">Starting at $199</span>
+                                <span class="hero-price-tag" data-en="$199 flat fee" data-jp="定額 $199">$199 flat fee</span>
                                 <span class="hero-price-dot">•</span>
                                 <span class="hero-delivery-tag" data-en="Delivered within 2 business days" data-jp="2営業日以内に納品">Delivered within 2 business days</span>
                             </div>
@@ -2620,7 +2714,7 @@ h1, h2, h3, h4 {
                     <div class="p-step-card">
                         <div class="p-step-num">Step 4</div>
                         <h4 data-en="Receive Your Copy" data-jp="完成原稿の受け取り">Receive Your Copy</h4>
-                        <p data-en="Receive your localized copy in Google Docs or Word." data-jp="コピペ可能なGoogle DocumentまたはWord形式で原稿をお届け。">Receive your localized copy in Google Docs or Word.</p>
+                        <p data-en="Choose Google Docs, Word, Markdown (.md), or JSON (.json) for your Japanese copy." data-jp="日本語原稿の納品形式はGoogle Docs、Word、Markdown（.md）、JSON（.json）から選べます。">Choose Google Docs, Word, Markdown (.md), or JSON (.json) for your Japanese copy.</p>
                     </div>
 
                     <div class="p-step-card">
@@ -2679,7 +2773,7 @@ h1, h2, h3, h4 {
                                 <span class="bullet-dot"></span>
                                 <div>
                                     <strong data-en="Format Options:" data-jp="納品ファイル形式：">Format Options:</strong>
-                                    <p data-en="Delivered in Google Docs or Word." data-jp="Google Document または Word 形式。">Delivered in Google Docs or Word.</p>
+                                    <p data-en="Google Docs, Word, Markdown (.md), or JSON (.json)." data-jp="Google Docs、Word、Markdown（.md）、JSON（.json）に対応。">Google Docs, Word, Markdown (.md), or JSON (.json).</p>
                                 </div>
                             </div>
 
@@ -2720,13 +2814,14 @@ h1, h2, h3, h4 {
                                 <li><svg class="bullet-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <strong data-en="App Title & Subtitle" data-jp="アプリタイトル＆サブタイトル">App Title & Subtitle</strong> <span data-en="optimized for Japanese ASO search terms" data-jp="海外インディー開発者・キローバルアプリのための日本市場特化ローカライズ ＆ ASO最適化。">optimized for Japanese ASO search terms</span></li>
                                 <li><svg class="bullet-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <strong data-en="Short & Full Description" data-jp="概要文・詳細説明文">Short & Full Description</strong> <span data-en="to convert store visitors into downloads" data-jp="（離脱を防ぎDLへ誘導）">to convert store visitors into downloads</span></li>
                                 <li><svg class="bullet-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <strong data-en="Release Notes / What's New" data-jp="アップデート情報 / 新機能テキスト">Release Notes / What's New</strong> <span data-en="for launch or version updates" data-jp="（リリースノートの日本語化）">for launch or version updates</span></li>
-                                <li><svg class="bullet-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <strong data-en="Delivered within 2 Business Days" data-jp="2営業日以内に納品">Delivered within 2 Business Days</strong> <span data-en="in Google Docs or Word" data-jp="（Google DocsまたはWord納品）">in Google Docs or Word</span></li>
+                                <li><svg class="bullet-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <strong data-en="Delivered within 2 Business Days" data-jp="2営業日以内に納品">Delivered within 2 Business Days</strong></li>
+                                <li><svg class="bullet-check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Google Docs, Word, Markdown (.md), or JSON (.json)" data-jp="Google Docs、Word、Markdown（.md）、JSON（.json）から選択">Google Docs, Word, Markdown (.md), or JSON (.json)</span></li>
                             </ul>
                         </div>
                         <div class="service-pricing-box">
                             <span class="price-currency">$</span>
                             <span class="price-val">199</span>
-                            <span class="price-period" data-en="one-time flat fee" data-jp="買い切り・追加費用なし">one-time flat fee</span>
+                            <span class="price-period" data-en="one-time flat fee per listing" data-jp="掲載ページ1件あたりの定額料金">one-time flat fee per listing</span>
                             <a href="https://www.paypal.com/ncp/payment/HZYUWPZ35QG8N" target="_blank" rel="noopener noreferrer" class="btn btn-coral btn-lg full-width">
                                 <span data-en="Buy Store Pack ($199)" data-jp="ストア説明文パック ($199) を購入">Buy Store Pack ($199)</span>
                             </a>
@@ -2735,6 +2830,30 @@ h1, h2, h3, h4 {
                             </button>
                         </div>
                     </div>
+                    <section class="listing-deliverable" id="listing-deliverable" aria-labelledby="listing-deliverable-title">
+                        <h3 id="listing-deliverable-title" data-en="What your App Store copy will look like" data-jp="App Store掲載文の納品見本">What your App Store copy will look like</h3>
+                        <p class="listing-deliverable-intro" data-en="An example of how we rewrite the opening of a Japanese App Store description." data-jp="日本語のApp Store説明文の冒頭を整えた例です。">An example of how we rewrite the opening of a Japanese App Store description.</p>
+                        <div class="listing-deliverable-comparison">
+                            <article class="listing-deliverable-card">
+                                <h4 class="listing-deliverable-label" data-en="Before" data-jp="改善前">Before</h4>
+                                <p class="listing-deliverable-app">Focus Timer Demo</p>
+                                <p class="listing-deliverable-field" data-en="App Store · Description opening" data-jp="App Store · 説明文の冒頭">App Store · Description opening</p>
+                                <p class="listing-deliverable-copy" lang="ja">「Focus Timer Demo」は<br>創意的な焦点強化応用である。</p>
+                                <p class="listing-deliverable-note" data-en="Reads like “a creative focus-enhancement application.”" data-jp="直訳調の言葉が続き、どんなアプリか伝わりにくくなっています。">Reads like “a creative focus-enhancement application.”</p>
+                            </article>
+                            <article class="listing-deliverable-card after">
+                                <h4 class="listing-deliverable-label" data-en="After" data-jp="改善後">After</h4>
+                                <p class="listing-deliverable-app">Focus Timer Demo</p>
+                                <p class="listing-deliverable-field" data-en="App Store · Description opening" data-jp="App Store · 説明文の冒頭">App Store · Description opening</p>
+                                <p class="listing-deliverable-copy" lang="ja">「Focus Timer Demo」は、<br>楽しみながら集中できるタイマーアプリです。</p>
+                                <p class="listing-deliverable-note" data-en="“A timer app that makes staying focused fun.”" data-jp="楽しさはそのままに、タイマーで集中を助けるアプリだと伝えます。">“A timer app that makes staying focused fun.”</p>
+                            </article>
+                        </div>
+                        <p data-en="The rewrite keeps the playful idea and makes the app’s purpose clear in everyday Japanese." data-jp="楽しさという元の意図を残しながら、アプリの用途を日常的な日本語で伝えます。">The rewrite keeps the playful idea and makes the app’s purpose clear in everyday Japanese.</p>
+                        <p class="listing-deliverable-note" data-en="We organize your Japanese copy by App Store Connect field and deliver it in your choice of Google Docs, Word, Markdown (.md), or JSON (.json)." data-jp="App Store Connectの入力欄ごとに整理し、Google Docs、Word、Markdown（.md）、JSON（.json）のうちご希望の形式でお渡しします。">We organize your Japanese copy by App Store Connect field and deliver it in your choice of Google Docs, Word, Markdown (.md), or JSON (.json).</p>
+                        <p class="listing-deliverable-note" data-en="Independent example with a fictional app name and recreated layout." data-jp="架空のアプリ名と再現画面を使った自主制作サンプルです。">Independent example with a fictional app name and recreated layout.</p>
+                        <a class="listing-deliverable-link" href="./assets/app-store-copy-deliverable.png" target="_blank" rel="noopener" data-en="View the one-page sample (PNG)" data-jp="1枚の納品見本を見る（PNG・英語）">View the one-page sample (PNG)</a>
+                    </section>
                 </div>
 
                 <!-- Secondary Add-ons Section -->
@@ -2753,7 +2872,7 @@ h1, h2, h3, h4 {
                         <p data-en="Complete Japanese copywriting for your single-page marketing website (e.g. myapp.com). Crafted to convert Japanese visitors into active users." data-jp="アプリ公式Webサイト（1ページ完結）の全コピーライティング。日本のユーザーが思わず試したくなる自然な文章へ。">Complete Japanese copywriting for your single-page marketing website (e.g. myapp.com). Crafted to convert Japanese visitors into active users.</p>
                         <ul class="addon-features">
                             <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Hero section, 3–5 features, social proof & FAQ" data-jp="ヒーロー、主要機能（3〜5点）、実績・FAQ">Hero section, 3–5 features, social proof & FAQ</span></li>
-                            <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Ready-to-paste text (Docs/Markdown) + Free revisions" data-jp="即貼り付け可能なDocs/Markdown形式 ＋ 無料修正">Ready-to-paste text (Docs/Markdown) + Free revisions</span></li>
+                            <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Google Docs, Word, Markdown (.md), or JSON (.json), with free revisions" data-jp="Google Docs、Word、Markdown（.md）、JSON（.json）に対応。無料修正付き">Google Docs, Word, Markdown (.md), or JSON (.json), with free revisions</span></li>
                             <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Delivered within 2–3 business days" data-jp="納期: 2〜3営業日以内">Delivered within 2–3 business days</span></li>
                         </ul>
                         <div style="display: flex; flex-direction: column; gap: 8px; margin-top: auto;">
@@ -2774,7 +2893,7 @@ h1, h2, h3, h4 {
                         <p data-en="For multi-page product websites and interactive SaaS/Web applications. Includes UI strings & i18n JSON support." data-jp="複数ページサイトやSaaS/Webアプリの操作画面（UI）まで、プロダクト全体を丸ごと日本語化。">For multi-page product websites and interactive SaaS/Web applications. Includes UI strings & i18n JSON support.</p>
                         <ul class="addon-features">
                             <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Multi-page product website + Web app UI buttons & menus" data-jp="複数ページのWebサイト ＋ Webアプリ操作画面・メニューUI">Multi-page product website + Web app UI buttons & menus</span></li>
-                            <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="i18n JSON / YAML file support for developer integration" data-jp="開発者がそのまま組み込めるi18n JSON / YAML対応">i18n JSON / YAML file support for developer integration</span></li>
+                            <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Google Docs, Word, Markdown (.md), or JSON (.json). i18n JSON and YAML are also supported for UI strings." data-jp="Google Docs、Word、Markdown（.md）、JSON（.json）に対応。UI文言はi18n用のJSONやYAMLでも納品できます。">Google Docs, Word, Markdown (.md), or JSON (.json). i18n JSON and YAML are also supported for UI strings.</span></li>
                             <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Japanese SEO metadata & search keyword optimization" data-jp="日本の検索エンジン向けSEOメタデータ・キーワード最適化">Japanese SEO metadata & search keyword optimization</span></li>
                             <li><svg class="bullet-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg> <span data-en="Tailored proposal & custom quote within 24 hours" data-jp="24時間以内に最適プランとお見積もりをご提案">Tailored proposal & custom quote within 24 hours</span></li>
                         </ul>
@@ -2841,7 +2960,7 @@ h1, h2, h3, h4 {
                             <span class="faq-toggle">+</span>
                         </div>
                         <div class="faq-answer">
-                            <p data-en="You'll receive ready-to-use Japanese copy in a clean Google Docs and Word file. You can simply copy and paste the text directly into App Store Connect, Google Play Console, or your website." data-jp="そのまま使えるように整理されたGoogle DocsおよびWordファイルで納品いたします。App Store ConnectやGoogle Play Console、自社Webサイトにコピー＆ペーストするだけで即座に公開できます。">You'll receive ready-to-use Japanese copy in a clean Google Docs and Word file. You can simply copy and paste the text directly into App Store Connect, Google Play Console, or your website.</p>
+                            <p data-en="Choose Google Docs, Word, Markdown (.md), or JSON (.json). We organize the copy by listing field or page section so you can add it to App Store Connect, Google Play Console, or your site. If you use a specific JSON structure, send us a sample file when you get in touch." data-jp="Google Docs、Word、Markdown（.md）、JSON（.json）からお選びいただけます。原稿はストアの入力欄やページのセクションごとに整理してお渡しします。指定のJSON構造がある場合は、ご相談時に見本ファイルをお送りください。">Choose Google Docs, Word, Markdown (.md), or JSON (.json). We organize the copy by listing field or page section so you can add it to App Store Connect, Google Play Console, or your site. If you use a specific JSON structure, send us a sample file when you get in touch.</p>
                         </div>
                     </div>
 
@@ -2889,7 +3008,7 @@ h1, h2, h3, h4 {
 
             <div class="trust-pill">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E85078" stroke-width="2.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                <span data-en="Starting at $199" data-jp="安心の定額 $199〜">Starting at $199</span>
+                <span data-en="$199 Store Listing Pack" data-jp="ストア説明文パック 定額 $199">$199 Store Listing Pack</span>
             </div>
 
             <div class="trust-pill">
@@ -2907,7 +3026,7 @@ h1, h2, h3, h4 {
                     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                     <div>
                         <strong data-en="Just Send Your URL" data-jp="URLを送るだけ">Just Send Your URL</strong>
-                        <span data-en="Starting at $199 · 2 Days" data-jp="定額 $199〜 · 2日納品">Starting at $199 · 2日納品</span>
+                        <span data-en="$199 Store Pack · 2 Business Days" data-jp="定額 $199 · 2営業日で納品">$199 Store Pack · 2 Business Days</span>
                     </div>
                 </div>
 
@@ -3072,7 +3191,7 @@ h1, h2, h3, h4 {
                 <p>Upon receipt of full payment, <strong>100% of all intellectual property rights, commercial rights, and copyrights</strong> of the localized Japanese copy, keywords, and text deliverables are fully transferred to the client. You own the copy forever with no royalty requirements.</p>
 
                 <h4 style="font-size: 0.95rem; color: var(--primary-indigo); margin-top: 16px; margin-bottom: 6px;">3. Delivery & Formats</h4>
-                <p>Standard delivery is within 2 to 3 business days, provided in clean Google Docs, Word, or Markdown format (or i18n JSON files for web apps).</p>
+                <p data-en="Standard delivery is within 2 to 3 business days. Available formats are Google Docs, Word, Markdown (.md), and JSON (.json). We also support i18n JSON and YAML for web app UI copy." data-jp="標準納期は2〜3営業日です。納品形式はGoogle Docs、Word、Markdown（.md）、JSON（.json）からお選びいただけます。WebアプリのUI文言はi18n用のJSONやYAMLにも対応しています。">Standard delivery is within 2 to 3 business days. Available formats are Google Docs, Word, Markdown (.md), and JSON (.json). We also support i18n JSON and YAML for web app UI copy.</p>
 
                 <h4 style="font-size: 0.95rem; color: var(--primary-indigo); margin-top: 16px; margin-bottom: 6px;">4. Disclaimer</h4>
                 <p>While we optimize copy to the highest cultural and conversion standards, download rates and App Store ranking algorithms are subject to Apple/Google platform policies and overall market dynamics.</p>
